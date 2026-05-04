@@ -1,0 +1,12 @@
+pandas
+numpy
+scikit-learn
+imbalanced-learn
+xgboost
+lightgbm
+kfp
+pytest
+flake8
+fastapi
+uvicorn
+prometheus-client

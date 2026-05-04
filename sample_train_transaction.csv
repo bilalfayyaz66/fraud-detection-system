@@ -1,0 +1,4 @@
+TransactionID,isFraud,TransactionAmt,ProductCD,card1
+1,0,100.5,W,1234
+2,1,250.0,C,5678
+3,0,50.0,W,2222

@@ -1,0 +1,17 @@
+venv/
+__pycache__/
+*.pyc
+
+train_transaction.csv
+train_identity.csv
+test_transaction.csv
+test_identity.csv
+sample_submission.csv
+
+*.zip
+*.pkl
+*.joblib
+*.model
+
+.ipynb_checkpoints/
+.DS_Store
